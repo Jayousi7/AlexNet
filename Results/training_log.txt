@@ -1,0 +1,820 @@
+C:\Users\User\PycharmProjects\AlexNet\.venv\Scripts\python.exe C:\Users\User\PycharmProjects\AlexNet\training.py
+Training on: cuda
+Downloading and loading CIFAR-100 dataset...
+C:\Users\User\PycharmProjects\AlexNet\.venv\Lib\site-packages\torchvision\datasets\cifar.py:83: VisibleDeprecationWarning: dtype(): align should be passed as Python or NumPy boolean but got `align=0`. Did you mean to pass a tuple to create a subarray type? (Deprecated NumPy 2.4)
+  entry = pickle.load(f, encoding="latin1")
+CIFAR-100 dataset loaded successfully.
+Epoch [1/90], Step [100/391], Loss: 4.6072
+Epoch [1/90], Step [200/391], Loss: 4.6045
+Epoch [1/90], Step [300/391], Loss: 4.6082
+
+--- Epoch 1 Summary ---
+Time: 39.66s
+Train Loss: 4.6056 | Val Loss: 4.6050
+Val Top-1 Acc: 1.00% | Val Top-5 Acc: 5.04%
+
+Epoch [2/90], Step [100/391], Loss: 4.6054
+Epoch [2/90], Step [200/391], Loss: 4.6040
+Epoch [2/90], Step [300/391], Loss: 4.6052
+
+--- Epoch 2 Summary ---
+Time: 39.69s
+Train Loss: 4.6054 | Val Loss: 4.6047
+Val Top-1 Acc: 1.32% | Val Top-5 Acc: 5.42%
+
+Epoch [3/90], Step [100/391], Loss: 4.6051
+Epoch [3/90], Step [200/391], Loss: 4.6045
+Epoch [3/90], Step [300/391], Loss: 4.6060
+
+--- Epoch 3 Summary ---
+Time: 40.14s
+Train Loss: 4.6047 | Val Loss: 4.6032
+Val Top-1 Acc: 2.26% | Val Top-5 Acc: 8.19%
+
+Epoch [4/90], Step [100/391], Loss: 4.6023
+Epoch [4/90], Step [200/391], Loss: 4.5980
+Epoch [4/90], Step [300/391], Loss: 4.5128
+
+--- Epoch 4 Summary ---
+Time: 39.53s
+Train Loss: 4.5602 | Val Loss: 4.3959
+Val Top-1 Acc: 2.87% | Val Top-5 Acc: 11.17%
+
+Epoch [5/90], Step [100/391], Loss: 4.3748
+Epoch [5/90], Step [200/391], Loss: 4.3641
+Epoch [5/90], Step [300/391], Loss: 4.0551
+
+--- Epoch 5 Summary ---
+Time: 40.21s
+Train Loss: 4.2398 | Val Loss: 4.0375
+Val Top-1 Acc: 6.83% | Val Top-5 Acc: 23.89%
+
+Epoch [6/90], Step [100/391], Loss: 3.9700
+Epoch [6/90], Step [200/391], Loss: 4.0859
+Epoch [6/90], Step [300/391], Loss: 3.9942
+
+--- Epoch 6 Summary ---
+Time: 39.98s
+Train Loss: 3.9949 | Val Loss: 3.8544
+Val Top-1 Acc: 9.24% | Val Top-5 Acc: 31.08%
+
+Epoch [7/90], Step [100/391], Loss: 3.7629
+Epoch [7/90], Step [200/391], Loss: 3.7366
+Epoch [7/90], Step [300/391], Loss: 3.6382
+
+--- Epoch 7 Summary ---
+Time: 41.42s
+Train Loss: 3.8285 | Val Loss: 3.6999
+Val Top-1 Acc: 11.67% | Val Top-5 Acc: 35.26%
+
+Epoch [8/90], Step [100/391], Loss: 3.6884
+Epoch [8/90], Step [200/391], Loss: 3.5311
+Epoch [8/90], Step [300/391], Loss: 3.7615
+
+--- Epoch 8 Summary ---
+Time: 40.06s
+Train Loss: 3.6431 | Val Loss: 3.5713
+Val Top-1 Acc: 13.93% | Val Top-5 Acc: 38.43%
+
+Epoch [9/90], Step [100/391], Loss: 3.5213
+Epoch [9/90], Step [200/391], Loss: 3.5848
+Epoch [9/90], Step [300/391], Loss: 3.5959
+
+--- Epoch 9 Summary ---
+Time: 40.81s
+Train Loss: 3.4815 | Val Loss: 3.2952
+Val Top-1 Acc: 19.16% | Val Top-5 Acc: 47.58%
+
+Epoch [10/90], Step [100/391], Loss: 3.3582
+Epoch [10/90], Step [200/391], Loss: 3.4476
+Epoch [10/90], Step [300/391], Loss: 3.0881
+
+--- Epoch 10 Summary ---
+Time: 41.41s
+Train Loss: 3.3115 | Val Loss: 3.1486
+Val Top-1 Acc: 21.05% | Val Top-5 Acc: 50.42%
+
+Epoch [11/90], Step [100/391], Loss: 3.1049
+Epoch [11/90], Step [200/391], Loss: 3.2388
+Epoch [11/90], Step [300/391], Loss: 3.0484
+
+--- Epoch 11 Summary ---
+Time: 40.38s
+Train Loss: 3.1500 | Val Loss: 2.9739
+Val Top-1 Acc: 24.50% | Val Top-5 Acc: 56.08%
+
+Epoch [12/90], Step [100/391], Loss: 3.0817
+Epoch [12/90], Step [200/391], Loss: 3.0237
+Epoch [12/90], Step [300/391], Loss: 2.9293
+
+--- Epoch 12 Summary ---
+Time: 41.32s
+Train Loss: 3.0109 | Val Loss: 2.8608
+Val Top-1 Acc: 27.35% | Val Top-5 Acc: 58.99%
+
+Epoch [13/90], Step [100/391], Loss: 2.9167
+Epoch [13/90], Step [200/391], Loss: 2.8254
+Epoch [13/90], Step [300/391], Loss: 2.8262
+
+--- Epoch 13 Summary ---
+Time: 42.52s
+Train Loss: 2.8748 | Val Loss: 2.7280
+Val Top-1 Acc: 30.04% | Val Top-5 Acc: 63.19%
+
+Epoch [14/90], Step [100/391], Loss: 2.8464
+Epoch [14/90], Step [200/391], Loss: 2.8308
+Epoch [14/90], Step [300/391], Loss: 2.6945
+
+--- Epoch 14 Summary ---
+Time: 41.91s
+Train Loss: 2.7443 | Val Loss: 2.6127
+Val Top-1 Acc: 31.81% | Val Top-5 Acc: 64.51%
+
+Epoch [15/90], Step [100/391], Loss: 2.6153
+Epoch [15/90], Step [200/391], Loss: 3.0843
+Epoch [15/90], Step [300/391], Loss: 2.4019
+
+--- Epoch 15 Summary ---
+Time: 40.87s
+Train Loss: 2.6264 | Val Loss: 2.4822
+Val Top-1 Acc: 35.30% | Val Top-5 Acc: 67.48%
+
+Epoch [16/90], Step [100/391], Loss: 2.7073
+Epoch [16/90], Step [200/391], Loss: 2.6421
+Epoch [16/90], Step [300/391], Loss: 2.6024
+
+--- Epoch 16 Summary ---
+Time: 40.86s
+Train Loss: 2.5220 | Val Loss: 2.4190
+Val Top-1 Acc: 36.43% | Val Top-5 Acc: 69.86%
+
+Epoch [17/90], Step [100/391], Loss: 2.1396
+Epoch [17/90], Step [200/391], Loss: 2.2514
+Epoch [17/90], Step [300/391], Loss: 2.7139
+
+--- Epoch 17 Summary ---
+Time: 41.04s
+Train Loss: 2.4202 | Val Loss: 2.3486
+Val Top-1 Acc: 38.38% | Val Top-5 Acc: 69.93%
+
+Epoch [18/90], Step [100/391], Loss: 2.7080
+Epoch [18/90], Step [200/391], Loss: 2.1727
+Epoch [18/90], Step [300/391], Loss: 2.2073
+
+--- Epoch 18 Summary ---
+Time: 41.32s
+Train Loss: 2.3322 | Val Loss: 2.1966
+Val Top-1 Acc: 41.81% | Val Top-5 Acc: 73.65%
+
+Epoch [19/90], Step [100/391], Loss: 2.2202
+Epoch [19/90], Step [200/391], Loss: 2.2999
+Epoch [19/90], Step [300/391], Loss: 2.1957
+
+--- Epoch 19 Summary ---
+Time: 41.35s
+Train Loss: 2.2565 | Val Loss: 2.2112
+Val Top-1 Acc: 41.51% | Val Top-5 Acc: 72.78%
+
+Epoch [20/90], Step [100/391], Loss: 2.0184
+Epoch [20/90], Step [200/391], Loss: 2.3730
+Epoch [20/90], Step [300/391], Loss: 2.1109
+
+--- Epoch 20 Summary ---
+Time: 40.99s
+Train Loss: 2.1835 | Val Loss: 2.0973
+Val Top-1 Acc: 43.90% | Val Top-5 Acc: 76.12%
+
+Epoch [21/90], Step [100/391], Loss: 2.1412
+Epoch [21/90], Step [200/391], Loss: 2.1216
+Epoch [21/90], Step [300/391], Loss: 2.3369
+
+--- Epoch 21 Summary ---
+Time: 39.99s
+Train Loss: 2.1029 | Val Loss: 2.0602
+Val Top-1 Acc: 44.74% | Val Top-5 Acc: 75.97%
+
+Epoch [22/90], Step [100/391], Loss: 2.0416
+Epoch [22/90], Step [200/391], Loss: 1.9203
+Epoch [22/90], Step [300/391], Loss: 2.2324
+
+--- Epoch 22 Summary ---
+Time: 40.34s
+Train Loss: 2.0393 | Val Loss: 1.9945
+Val Top-1 Acc: 47.15% | Val Top-5 Acc: 77.65%
+
+Epoch [23/90], Step [100/391], Loss: 1.9804
+Epoch [23/90], Step [200/391], Loss: 1.7439
+Epoch [23/90], Step [300/391], Loss: 2.2590
+
+--- Epoch 23 Summary ---
+Time: 41.10s
+Train Loss: 1.9741 | Val Loss: 1.9327
+Val Top-1 Acc: 48.02% | Val Top-5 Acc: 78.46%
+
+Epoch [24/90], Step [100/391], Loss: 1.8333
+Epoch [24/90], Step [200/391], Loss: 1.6918
+Epoch [24/90], Step [300/391], Loss: 2.0989
+
+--- Epoch 24 Summary ---
+Time: 40.79s
+Train Loss: 1.9253 | Val Loss: 1.9285
+Val Top-1 Acc: 47.76% | Val Top-5 Acc: 78.54%
+
+Epoch [25/90], Step [100/391], Loss: 1.6225
+Epoch [25/90], Step [200/391], Loss: 1.9422
+Epoch [25/90], Step [300/391], Loss: 2.0650
+
+--- Epoch 25 Summary ---
+Time: 40.85s
+Train Loss: 1.8670 | Val Loss: 1.8774
+Val Top-1 Acc: 49.49% | Val Top-5 Acc: 79.22%
+
+Epoch [26/90], Step [100/391], Loss: 1.8097
+Epoch [26/90], Step [200/391], Loss: 1.8936
+Epoch [26/90], Step [300/391], Loss: 1.9525
+
+--- Epoch 26 Summary ---
+Time: 40.61s
+Train Loss: 1.8164 | Val Loss: 1.8962
+Val Top-1 Acc: 49.05% | Val Top-5 Acc: 79.28%
+
+Epoch [27/90], Step [100/391], Loss: 1.8207
+Epoch [27/90], Step [200/391], Loss: 1.8283
+Epoch [27/90], Step [300/391], Loss: 1.5731
+
+--- Epoch 27 Summary ---
+Time: 40.11s
+Train Loss: 1.7549 | Val Loss: 1.8032
+Val Top-1 Acc: 51.33% | Val Top-5 Acc: 80.79%
+
+Epoch [28/90], Step [100/391], Loss: 2.0343
+Epoch [28/90], Step [200/391], Loss: 1.8448
+Epoch [28/90], Step [300/391], Loss: 1.8586
+
+--- Epoch 28 Summary ---
+Time: 40.48s
+Train Loss: 1.7199 | Val Loss: 1.7807
+Val Top-1 Acc: 51.29% | Val Top-5 Acc: 81.34%
+
+Epoch [29/90], Step [100/391], Loss: 1.5713
+Epoch [29/90], Step [200/391], Loss: 1.7712
+Epoch [29/90], Step [300/391], Loss: 1.4967
+
+--- Epoch 29 Summary ---
+Time: 40.83s
+Train Loss: 1.6718 | Val Loss: 1.7337
+Val Top-1 Acc: 52.99% | Val Top-5 Acc: 81.62%
+
+Epoch [30/90], Step [100/391], Loss: 1.6523
+Epoch [30/90], Step [200/391], Loss: 1.5183
+Epoch [30/90], Step [300/391], Loss: 1.5013
+
+--- Epoch 30 Summary ---
+Time: 40.82s
+Train Loss: 1.6231 | Val Loss: 1.7526
+Val Top-1 Acc: 52.20% | Val Top-5 Acc: 81.61%
+
+Epoch [31/90], Step [100/391], Loss: 1.7814
+Epoch [31/90], Step [200/391], Loss: 1.5933
+Epoch [31/90], Step [300/391], Loss: 1.5801
+
+--- Epoch 31 Summary ---
+Time: 40.66s
+Train Loss: 1.5748 | Val Loss: 1.7011
+Val Top-1 Acc: 53.71% | Val Top-5 Acc: 82.66%
+
+Epoch [32/90], Step [100/391], Loss: 1.7514
+Epoch [32/90], Step [200/391], Loss: 1.4534
+Epoch [32/90], Step [300/391], Loss: 1.7279
+
+--- Epoch 32 Summary ---
+Time: 41.28s
+Train Loss: 1.5389 | Val Loss: 1.6954
+Val Top-1 Acc: 53.59% | Val Top-5 Acc: 82.42%
+
+Epoch [33/90], Step [100/391], Loss: 1.4260
+Epoch [33/90], Step [200/391], Loss: 1.4910
+Epoch [33/90], Step [300/391], Loss: 1.4747
+
+--- Epoch 33 Summary ---
+Time: 41.04s
+Train Loss: 1.5022 | Val Loss: 1.6637
+Val Top-1 Acc: 54.73% | Val Top-5 Acc: 82.86%
+
+Epoch [34/90], Step [100/391], Loss: 1.4654
+Epoch [34/90], Step [200/391], Loss: 1.6989
+Epoch [34/90], Step [300/391], Loss: 1.2623
+
+--- Epoch 34 Summary ---
+Time: 41.02s
+Train Loss: 1.4662 | Val Loss: 1.6481
+Val Top-1 Acc: 55.18% | Val Top-5 Acc: 83.03%
+
+Epoch [35/90], Step [100/391], Loss: 1.4123
+Epoch [35/90], Step [200/391], Loss: 1.3137
+Epoch [35/90], Step [300/391], Loss: 1.2212
+
+--- Epoch 35 Summary ---
+Time: 41.75s
+Train Loss: 1.4215 | Val Loss: 1.6482
+Val Top-1 Acc: 54.74% | Val Top-5 Acc: 83.13%
+
+Epoch [36/90], Step [100/391], Loss: 1.3824
+Epoch [36/90], Step [200/391], Loss: 1.2281
+Epoch [36/90], Step [300/391], Loss: 1.4089
+
+--- Epoch 36 Summary ---
+Time: 40.66s
+Train Loss: 1.3878 | Val Loss: 1.6564
+Val Top-1 Acc: 54.66% | Val Top-5 Acc: 83.22%
+
+Epoch [37/90], Step [100/391], Loss: 1.3105
+Epoch [37/90], Step [200/391], Loss: 1.4912
+Epoch [37/90], Step [300/391], Loss: 1.4352
+
+--- Epoch 37 Summary ---
+Time: 41.00s
+Train Loss: 1.3507 | Val Loss: 1.5812
+Val Top-1 Acc: 56.75% | Val Top-5 Acc: 84.08%
+
+Epoch [38/90], Step [100/391], Loss: 1.1598
+Epoch [38/90], Step [200/391], Loss: 1.3070
+Epoch [38/90], Step [300/391], Loss: 1.3076
+
+--- Epoch 38 Summary ---
+Time: 40.79s
+Train Loss: 1.3289 | Val Loss: 1.5942
+Val Top-1 Acc: 56.05% | Val Top-5 Acc: 84.04%
+
+Epoch [39/90], Step [100/391], Loss: 1.1398
+Epoch [39/90], Step [200/391], Loss: 1.0480
+Epoch [39/90], Step [300/391], Loss: 1.0457
+
+--- Epoch 39 Summary ---
+Time: 40.91s
+Train Loss: 1.2917 | Val Loss: 1.5714
+Val Top-1 Acc: 57.00% | Val Top-5 Acc: 84.53%
+
+Epoch [40/90], Step [100/391], Loss: 1.2760
+Epoch [40/90], Step [200/391], Loss: 1.4450
+Epoch [40/90], Step [300/391], Loss: 1.2425
+
+--- Epoch 40 Summary ---
+Time: 40.86s
+Train Loss: 1.2528 | Val Loss: 1.5864
+Val Top-1 Acc: 56.22% | Val Top-5 Acc: 84.28%
+
+Epoch [41/90], Step [100/391], Loss: 1.2225
+Epoch [41/90], Step [200/391], Loss: 1.2250
+Epoch [41/90], Step [300/391], Loss: 1.3878
+
+--- Epoch 41 Summary ---
+Time: 40.95s
+Train Loss: 1.2441 | Val Loss: 1.6033
+Val Top-1 Acc: 56.23% | Val Top-5 Acc: 84.13%
+
+Epoch [42/90], Step [100/391], Loss: 1.2099
+Epoch [42/90], Step [200/391], Loss: 1.1613
+Epoch [42/90], Step [300/391], Loss: 1.2122
+
+--- Epoch 42 Summary ---
+Time: 41.04s
+Train Loss: 1.1989 | Val Loss: 1.5787
+Val Top-1 Acc: 56.88% | Val Top-5 Acc: 84.21%
+
+Epoch [43/90], Step [100/391], Loss: 1.1816
+Epoch [43/90], Step [200/391], Loss: 1.4446
+Epoch [43/90], Step [300/391], Loss: 1.0838
+
+--- Epoch 43 Summary ---
+Time: 40.75s
+Train Loss: 1.1791 | Val Loss: 1.5688
+Val Top-1 Acc: 56.73% | Val Top-5 Acc: 84.43%
+
+Epoch [44/90], Step [100/391], Loss: 1.2432
+Epoch [44/90], Step [200/391], Loss: 1.1772
+Epoch [44/90], Step [300/391], Loss: 0.9854
+
+--- Epoch 44 Summary ---
+Time: 40.85s
+Train Loss: 1.1534 | Val Loss: 1.5262
+Val Top-1 Acc: 58.08% | Val Top-5 Acc: 84.99%
+
+Epoch [45/90], Step [100/391], Loss: 1.1715
+Epoch [45/90], Step [200/391], Loss: 1.2112
+Epoch [45/90], Step [300/391], Loss: 1.2159
+
+--- Epoch 45 Summary ---
+Time: 40.52s
+Train Loss: 1.1295 | Val Loss: 1.5487
+Val Top-1 Acc: 57.59% | Val Top-5 Acc: 84.54%
+
+Epoch [46/90], Step [100/391], Loss: 1.0680
+Epoch [46/90], Step [200/391], Loss: 0.9532
+Epoch [46/90], Step [300/391], Loss: 1.2655
+
+--- Epoch 46 Summary ---
+Time: 41.25s
+Train Loss: 1.0992 | Val Loss: 1.5538
+Val Top-1 Acc: 57.47% | Val Top-5 Acc: 84.99%
+
+Epoch [47/90], Step [100/391], Loss: 1.1661
+Epoch [47/90], Step [200/391], Loss: 1.0598
+Epoch [47/90], Step [300/391], Loss: 1.1199
+
+--- Epoch 47 Summary ---
+Time: 40.86s
+Train Loss: 1.0807 | Val Loss: 1.5373
+Val Top-1 Acc: 57.88% | Val Top-5 Acc: 84.89%
+
+Epoch [48/90], Step [100/391], Loss: 0.9721
+Epoch [48/90], Step [200/391], Loss: 1.2126
+Epoch [48/90], Step [300/391], Loss: 1.1957
+
+--- Epoch 48 Summary ---
+Time: 41.17s
+Train Loss: 1.0495 | Val Loss: 1.5778
+Val Top-1 Acc: 57.49% | Val Top-5 Acc: 84.61%
+
+Epoch [49/90], Step [100/391], Loss: 1.1992
+Epoch [49/90], Step [200/391], Loss: 0.9371
+Epoch [49/90], Step [300/391], Loss: 1.1458
+
+--- Epoch 49 Summary ---
+Time: 40.80s
+Train Loss: 1.0279 | Val Loss: 1.5074
+Val Top-1 Acc: 58.98% | Val Top-5 Acc: 85.24%
+
+Epoch [50/90], Step [100/391], Loss: 1.0301
+Epoch [50/90], Step [200/391], Loss: 1.1459
+Epoch [50/90], Step [300/391], Loss: 1.0132
+
+--- Epoch 50 Summary ---
+Time: 40.84s
+Train Loss: 1.0000 | Val Loss: 1.5322
+Val Top-1 Acc: 58.37% | Val Top-5 Acc: 84.65%
+
+Epoch [51/90], Step [100/391], Loss: 0.9495
+Epoch [51/90], Step [200/391], Loss: 0.8355
+Epoch [51/90], Step [300/391], Loss: 1.1785
+
+--- Epoch 51 Summary ---
+Time: 40.46s
+Train Loss: 0.9777 | Val Loss: 1.5417
+Val Top-1 Acc: 57.97% | Val Top-5 Acc: 84.83%
+
+Epoch [52/90], Step [100/391], Loss: 1.0781
+Epoch [52/90], Step [200/391], Loss: 0.9481
+Epoch [52/90], Step [300/391], Loss: 1.0711
+
+--- Epoch 52 Summary ---
+Time: 40.01s
+Train Loss: 0.9670 | Val Loss: 1.5053
+Val Top-1 Acc: 58.98% | Val Top-5 Acc: 85.14%
+
+Epoch [53/90], Step [100/391], Loss: 0.8775
+Epoch [53/90], Step [200/391], Loss: 0.9194
+Epoch [53/90], Step [300/391], Loss: 0.9718
+
+--- Epoch 53 Summary ---
+Time: 40.02s
+Train Loss: 0.9446 | Val Loss: 1.4876
+Val Top-1 Acc: 59.01% | Val Top-5 Acc: 86.20%
+
+Epoch [54/90], Step [100/391], Loss: 0.7782
+Epoch [54/90], Step [200/391], Loss: 0.7177
+Epoch [54/90], Step [300/391], Loss: 0.7973
+
+--- Epoch 54 Summary ---
+Time: 40.01s
+Train Loss: 0.9079 | Val Loss: 1.5234
+Val Top-1 Acc: 59.13% | Val Top-5 Acc: 85.71%
+
+Epoch [55/90], Step [100/391], Loss: 0.9395
+Epoch [55/90], Step [200/391], Loss: 0.9639
+Epoch [55/90], Step [300/391], Loss: 0.9114
+
+--- Epoch 55 Summary ---
+Time: 40.15s
+Train Loss: 0.8990 | Val Loss: 1.5160
+Val Top-1 Acc: 58.96% | Val Top-5 Acc: 85.44%
+
+Epoch [56/90], Step [100/391], Loss: 0.9528
+Epoch [56/90], Step [200/391], Loss: 0.8307
+Epoch [56/90], Step [300/391], Loss: 0.8444
+
+--- Epoch 56 Summary ---
+Time: 40.70s
+Train Loss: 0.8823 | Val Loss: 1.4979
+Val Top-1 Acc: 59.44% | Val Top-5 Acc: 85.79%
+
+Epoch [57/90], Step [100/391], Loss: 0.8860
+Epoch [57/90], Step [200/391], Loss: 0.7421
+Epoch [57/90], Step [300/391], Loss: 0.8689
+
+--- Epoch 57 Summary ---
+Time: 40.97s
+Train Loss: 0.8619 | Val Loss: 1.4871
+Val Top-1 Acc: 60.23% | Val Top-5 Acc: 85.61%
+
+Epoch [58/90], Step [100/391], Loss: 0.8737
+Epoch [58/90], Step [200/391], Loss: 0.7268
+Epoch [58/90], Step [300/391], Loss: 0.7591
+
+--- Epoch 58 Summary ---
+Time: 41.57s
+Train Loss: 0.8439 | Val Loss: 1.4919
+Val Top-1 Acc: 59.44% | Val Top-5 Acc: 85.90%
+
+Epoch [59/90], Step [100/391], Loss: 0.8822
+Epoch [59/90], Step [200/391], Loss: 0.7679
+Epoch [59/90], Step [300/391], Loss: 0.9247
+
+--- Epoch 59 Summary ---
+Time: 41.06s
+Train Loss: 0.8138 | Val Loss: 1.4787
+Val Top-1 Acc: 60.27% | Val Top-5 Acc: 85.94%
+
+Epoch [60/90], Step [100/391], Loss: 0.6961
+Epoch [60/90], Step [200/391], Loss: 0.9588
+Epoch [60/90], Step [300/391], Loss: 0.9308
+
+--- Epoch 60 Summary ---
+Time: 40.63s
+Train Loss: 0.7980 | Val Loss: 1.5419
+Val Top-1 Acc: 58.70% | Val Top-5 Acc: 85.03%
+
+Epoch [61/90], Step [100/391], Loss: 0.8475
+Epoch [61/90], Step [200/391], Loss: 0.8060
+Epoch [61/90], Step [300/391], Loss: 0.8273
+
+--- Epoch 61 Summary ---
+Time: 40.62s
+Train Loss: 0.7916 | Val Loss: 1.4848
+Val Top-1 Acc: 59.90% | Val Top-5 Acc: 85.74%
+
+Epoch [62/90], Step [100/391], Loss: 0.7026
+Epoch [62/90], Step [200/391], Loss: 0.8336
+Epoch [62/90], Step [300/391], Loss: 0.7659
+
+--- Epoch 62 Summary ---
+Time: 40.59s
+Train Loss: 0.7673 | Val Loss: 1.4954
+Val Top-1 Acc: 59.70% | Val Top-5 Acc: 85.79%
+
+Epoch [63/90], Step [100/391], Loss: 0.5725
+Epoch [63/90], Step [200/391], Loss: 0.7427
+Epoch [63/90], Step [300/391], Loss: 0.7961
+
+--- Epoch 63 Summary ---
+Time: 40.78s
+Train Loss: 0.7622 | Val Loss: 1.5845
+Val Top-1 Acc: 57.64% | Val Top-5 Acc: 84.80%
+
+Epoch [64/90], Step [100/391], Loss: 0.8678
+Epoch [64/90], Step [200/391], Loss: 0.5939
+Epoch [64/90], Step [300/391], Loss: 0.7621
+
+--- Epoch 64 Summary ---
+Time: 40.78s
+Train Loss: 0.7416 | Val Loss: 1.5143
+Val Top-1 Acc: 59.58% | Val Top-5 Acc: 85.78%
+
+Epoch [65/90], Step [100/391], Loss: 0.7587
+Epoch [65/90], Step [200/391], Loss: 0.6857
+Epoch [65/90], Step [300/391], Loss: 0.7744
+
+--- Epoch 65 Summary ---
+Time: 40.65s
+Train Loss: 0.7203 | Val Loss: 1.5397
+Val Top-1 Acc: 58.99% | Val Top-5 Acc: 85.51%
+
+Epoch [66/90], Step [100/391], Loss: 0.6561
+Epoch [66/90], Step [200/391], Loss: 0.4287
+Epoch [66/90], Step [300/391], Loss: 0.5050
+
+--- Epoch 66 Summary ---
+Time: 40.79s
+Train Loss: 0.4751 | Val Loss: 1.3835
+Val Top-1 Acc: 63.30% | Val Top-5 Acc: 87.86%
+
+Epoch [67/90], Step [100/391], Loss: 0.3679
+Epoch [67/90], Step [200/391], Loss: 0.4097
+Epoch [67/90], Step [300/391], Loss: 0.3947
+
+--- Epoch 67 Summary ---
+Time: 40.44s
+Train Loss: 0.4097 | Val Loss: 1.3864
+Val Top-1 Acc: 63.93% | Val Top-5 Acc: 87.97%
+
+Epoch [68/90], Step [100/391], Loss: 0.3770
+Epoch [68/90], Step [200/391], Loss: 0.4273
+Epoch [68/90], Step [300/391], Loss: 0.4430
+
+--- Epoch 68 Summary ---
+Time: 40.36s
+Train Loss: 0.3883 | Val Loss: 1.3975
+Val Top-1 Acc: 64.02% | Val Top-5 Acc: 87.85%
+
+Epoch [69/90], Step [100/391], Loss: 0.4223
+Epoch [69/90], Step [200/391], Loss: 0.3388
+Epoch [69/90], Step [300/391], Loss: 0.4790
+
+--- Epoch 69 Summary ---
+Time: 40.85s
+Train Loss: 0.3670 | Val Loss: 1.4112
+Val Top-1 Acc: 63.55% | Val Top-5 Acc: 87.82%
+
+Epoch [70/90], Step [100/391], Loss: 0.3663
+Epoch [70/90], Step [200/391], Loss: 0.3408
+Epoch [70/90], Step [300/391], Loss: 0.3342
+
+--- Epoch 70 Summary ---
+Time: 40.28s
+Train Loss: 0.3560 | Val Loss: 1.4096
+Val Top-1 Acc: 63.67% | Val Top-5 Acc: 87.84%
+
+Epoch [71/90], Step [100/391], Loss: 0.3405
+Epoch [71/90], Step [200/391], Loss: 0.3462
+Epoch [71/90], Step [300/391], Loss: 0.3683
+
+--- Epoch 71 Summary ---
+Time: 41.26s
+Train Loss: 0.3433 | Val Loss: 1.4174
+Val Top-1 Acc: 63.57% | Val Top-5 Acc: 87.83%
+
+Epoch [72/90], Step [100/391], Loss: 0.4835
+Epoch [72/90], Step [200/391], Loss: 0.4235
+Epoch [72/90], Step [300/391], Loss: 0.3885
+
+--- Epoch 72 Summary ---
+Time: 40.08s
+Train Loss: 0.3363 | Val Loss: 1.4229
+Val Top-1 Acc: 63.65% | Val Top-5 Acc: 88.13%
+
+Epoch [73/90], Step [100/391], Loss: 0.3675
+Epoch [73/90], Step [200/391], Loss: 0.3190
+Epoch [73/90], Step [300/391], Loss: 0.3301
+
+--- Epoch 73 Summary ---
+Time: 40.72s
+Train Loss: 0.3172 | Val Loss: 1.4136
+Val Top-1 Acc: 63.86% | Val Top-5 Acc: 87.97%
+
+Epoch [74/90], Step [100/391], Loss: 0.3808
+Epoch [74/90], Step [200/391], Loss: 0.2070
+Epoch [74/90], Step [300/391], Loss: 0.4087
+
+--- Epoch 74 Summary ---
+Time: 39.95s
+Train Loss: 0.3135 | Val Loss: 1.4138
+Val Top-1 Acc: 63.93% | Val Top-5 Acc: 87.99%
+
+Epoch [75/90], Step [100/391], Loss: 0.2461
+Epoch [75/90], Step [200/391], Loss: 0.3305
+Epoch [75/90], Step [300/391], Loss: 0.3081
+
+--- Epoch 75 Summary ---
+Time: 46.50s
+Train Loss: 0.3055 | Val Loss: 1.4158
+Val Top-1 Acc: 63.86% | Val Top-5 Acc: 88.13%
+
+Epoch [76/90], Step [100/391], Loss: 0.3491
+Epoch [76/90], Step [200/391], Loss: 0.2367
+Epoch [76/90], Step [300/391], Loss: 0.3781
+
+--- Epoch 76 Summary ---
+Time: 46.91s
+Train Loss: 0.3048 | Val Loss: 1.4179
+Val Top-1 Acc: 63.90% | Val Top-5 Acc: 88.04%
+
+Epoch [77/90], Step [100/391], Loss: 0.2463
+Epoch [77/90], Step [200/391], Loss: 0.3080
+Epoch [77/90], Step [300/391], Loss: 0.2977
+
+--- Epoch 77 Summary ---
+Time: 46.54s
+Train Loss: 0.3025 | Val Loss: 1.4154
+Val Top-1 Acc: 63.85% | Val Top-5 Acc: 88.13%
+
+Epoch [78/90], Step [100/391], Loss: 0.2358
+Epoch [78/90], Step [200/391], Loss: 0.3799
+Epoch [78/90], Step [300/391], Loss: 0.2856
+
+--- Epoch 78 Summary ---
+Time: 46.39s
+Train Loss: 0.3039 | Val Loss: 1.4182
+Val Top-1 Acc: 64.00% | Val Top-5 Acc: 88.06%
+
+Epoch [79/90], Step [100/391], Loss: 0.2912
+Epoch [79/90], Step [200/391], Loss: 0.2633
+Epoch [79/90], Step [300/391], Loss: 0.2136
+
+--- Epoch 79 Summary ---
+Time: 46.55s
+Train Loss: 0.2964 | Val Loss: 1.4180
+Val Top-1 Acc: 64.01% | Val Top-5 Acc: 88.10%
+
+Epoch [80/90], Step [100/391], Loss: 0.2742
+Epoch [80/90], Step [200/391], Loss: 0.2686
+Epoch [80/90], Step [300/391], Loss: 0.2430
+
+--- Epoch 80 Summary ---
+Time: 46.84s
+Train Loss: 0.3026 | Val Loss: 1.4179
+Val Top-1 Acc: 63.97% | Val Top-5 Acc: 88.09%
+
+Epoch [81/90], Step [100/391], Loss: 0.3667
+Epoch [81/90], Step [200/391], Loss: 0.2810
+Epoch [81/90], Step [300/391], Loss: 0.3433
+
+--- Epoch 81 Summary ---
+Time: 46.90s
+Train Loss: 0.2992 | Val Loss: 1.4181
+Val Top-1 Acc: 63.95% | Val Top-5 Acc: 88.07%
+
+Epoch [82/90], Step [100/391], Loss: 0.3286
+Epoch [82/90], Step [200/391], Loss: 0.2479
+Epoch [82/90], Step [300/391], Loss: 0.2762
+
+--- Epoch 82 Summary ---
+Time: 47.27s
+Train Loss: 0.3014 | Val Loss: 1.4182
+Val Top-1 Acc: 64.02% | Val Top-5 Acc: 88.09%
+
+Epoch [83/90], Step [100/391], Loss: 0.2615
+Epoch [83/90], Step [200/391], Loss: 0.3259
+Epoch [83/90], Step [300/391], Loss: 0.3164
+
+--- Epoch 83 Summary ---
+Time: 46.67s
+Train Loss: 0.3013 | Val Loss: 1.4179
+Val Top-1 Acc: 64.00% | Val Top-5 Acc: 88.07%
+
+Epoch [84/90], Step [100/391], Loss: 0.3147
+Epoch [84/90], Step [200/391], Loss: 0.2089
+Epoch [84/90], Step [300/391], Loss: 0.2157
+
+--- Epoch 84 Summary ---
+Time: 46.82s
+Train Loss: 0.3011 | Val Loss: 1.4179
+Val Top-1 Acc: 63.98% | Val Top-5 Acc: 88.09%
+
+Epoch [85/90], Step [100/391], Loss: 0.2764
+Epoch [85/90], Step [200/391], Loss: 0.2712
+Epoch [85/90], Step [300/391], Loss: 0.2757
+
+--- Epoch 85 Summary ---
+Time: 47.65s
+Train Loss: 0.2972 | Val Loss: 1.4179
+Val Top-1 Acc: 63.97% | Val Top-5 Acc: 88.09%
+
+Epoch [86/90], Step [100/391], Loss: 0.2812
+Epoch [86/90], Step [200/391], Loss: 0.3194
+Epoch [86/90], Step [300/391], Loss: 0.2610
+
+--- Epoch 86 Summary ---
+Time: 47.73s
+Train Loss: 0.2993 | Val Loss: 1.4179
+Val Top-1 Acc: 63.98% | Val Top-5 Acc: 88.08%
+
+Epoch [87/90], Step [100/391], Loss: 0.2686
+Epoch [87/90], Step [200/391], Loss: 0.4370
+Epoch [87/90], Step [300/391], Loss: 0.4083
+
+--- Epoch 87 Summary ---
+Time: 47.16s
+Train Loss: 0.2993 | Val Loss: 1.4179
+Val Top-1 Acc: 63.97% | Val Top-5 Acc: 88.09%
+
+Epoch [88/90], Step [100/391], Loss: 0.2642
+Epoch [88/90], Step [200/391], Loss: 0.3105
+Epoch [88/90], Step [300/391], Loss: 0.3163
+
+--- Epoch 88 Summary ---
+Time: 46.73s
+Train Loss: 0.2991 | Val Loss: 1.4179
+Val Top-1 Acc: 63.98% | Val Top-5 Acc: 88.07%
+
+Epoch [89/90], Step [100/391], Loss: 0.3328
+Epoch [89/90], Step [200/391], Loss: 0.3391
+Epoch [89/90], Step [300/391], Loss: 0.3211
+
+--- Epoch 89 Summary ---
+Time: 46.39s
+Train Loss: 0.2964 | Val Loss: 1.4179
+Val Top-1 Acc: 63.98% | Val Top-5 Acc: 88.08%
+
+Epoch [90/90], Step [100/391], Loss: 0.3529
+Epoch [90/90], Step [200/391], Loss: 0.2757
+Epoch [90/90], Step [300/391], Loss: 0.3155
+
+--- Epoch 90 Summary ---
+Time: 46.21s
+Train Loss: 0.2931 | Val Loss: 1.4179
+Val Top-1 Acc: 63.98% | Val Top-5 Acc: 88.08%
+
+Training Complete! Saving final model and plotting results...
+Model saved to 'alexnet_final_weights.pth'
+
+Process finished with exit code 0
